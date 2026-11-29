@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <title>Dayne Andersen-Lambrecht — Engineering Résumé</title>
-  <meta name="description" content="Engineering experience, team leadership, and AWS service delivery. Interested in Seattle-area engineering roles.">
+  <title>Dayne Andersen-Lambrecht - Résumé</title>
+  <meta name="description" content="Résumé for Dayne Andersen-Lambrecht: backend and distributed systems engineering at Amazon and AWS.">
   <link rel="canonical" href="https://dandersen.net/resume">
   <link rel="stylesheet" href="/styles.css">
 </head>
@@ -16,46 +16,64 @@
     <header class="resume-intro">
       <h1>Dayne Andersen-Lambrecht</h1>
       <p class="lead">Senior Software Engineer / Tech Lead</p>
-      <p class="role-interest">Interested in senior, staff, and tech lead roles in the Seattle area.</p>
+      <p class="role-interest">Open to senior, staff, or tech lead roles in the Seattle area.</p>
       <p class="resume-contact"><!--email_off--><a href="mailto:dayandersen@gmail.com?subject=Engineering%20role%20inquiry">dayandersen@gmail.com</a><!--/email_off--> · <a href="https://linkedin.com/in/dayne-andersen">LinkedIn</a> · <a href="https://github.com/dayandersen">GitHub</a> · <a href="https://dandersen.net/">dandersen.net</a></p>
-      <p class="print-hint">Use your browser’s Print menu to print or save as PDF.</p>
+      <p class="print-hint">Use your browser's Print menu if you want a PDF.</p>
     </header>
     <section class="resume-section" aria-labelledby="summary-heading">
       <h2 id="summary-heading">Summary</h2>
-      <p>I build distributed systems for policy and compliance. I’ve led a team of 10 at Amazon, worked across teams, and shipped AWS services from idea to production.</p>
+      <p>Backend software engineer at Amazon since 2019 (Java, Kotlin, TypeScript, AWS). I've spent most of my time building compliance tooling, content review platforms, and public AWS services from initial research and design through security review, launch, and operations.</p>
     </section>
     <section class="resume-section" aria-labelledby="experience-heading">
       <h2 id="experience-heading">Experience</h2>
       <article>
-        <h3>Amazon</h3>
+        <h3>Amazon Risk Detection, Auditing &amp; Reporting (formerly Amazon Publishing)</h3>
         <p>Senior Software Engineer / Tech Lead</p>
-        <p class="meta"><time datetime="2023-09">September 2023</time> — Present</p>
+        <p class="meta"><time datetime="2023-09">September 2023</time> - Present</p>
         <ul>
-          <li>Led a team of 10 on policy and compliance engineering, working with teams across Amazon.</li>
-          <li>Previously at Amazon Publishing: content review platforms, tenant APIs, and engineering mentorship.</li>
-          <li>Reduced tenant onboarding at Amazon Publishing from 11 weeks to 4 weeks.</li>
+          <li>Led a 10-person team rolling out cross-company policy detection, human review access controls, data retention, and legal compliance reporting across Amazon (coordinating with legal across orgs, security reviewers, and external industry groups).</li>
+          <li>Built a managed CRUDL API for content policy reviews + review state so internal teams could meet SLAs without writing their own tooling, dropping onboarding time from 11 weeks to 4 weeks.</li>
+          <li>Added automated content review deduplication, cutting human operator review time by 10% on average (up to 70% in bursts, saving ~450 operator hours/month).</li>
+          <li>Delivered unified tenant metrics dashboards and a shared OpenSearch query library + API; rescued a broken ingestion pipeline and recovered tens of millions of missing records across 18 months with zero downtime.</li>
         </ul>
       </article>
       <article>
         <h3>AWS DataSync</h3>
-        <p class="meta"><time datetime="2021-09">September 2021</time> — <time datetime="2023-09">September 2023</time></p>
+        <p>Software Development Engineer</p>
+        <p class="meta"><time datetime="2021-09">September 2021</time> - <time datetime="2023-09">September 2023</time></p>
         <ul>
-          <li>Shipped DataSync Discovery from napkin sketch to public AWS service.</li>
-          <li>Optimized data processing jobs, saving more than $5M per year in infrastructure costs.</li>
+          <li>Tech lead for AWS DataSync Discovery (inspecting customers' on-prem NAS clusters for monitoring and migration), shipping it from initial domain research to public AWS launch inside a one-year deadline.</li>
+          <li>Designed the APIs and backing datastores (including time-series storage for the console UI), owned CI/CD, and ran security reviews + multiple penetration tests ahead of launch.</li>
+          <li>Optimized ETL jobs through infrastructure sizing, parameter tuning, and NoSQL access pattern fixes, cutting $5M+/year in running costs.</li>
+          <li>Mentored junior engineers, including two promoted to mid-level.</li>
         </ul>
       </article>
       <article>
         <h3>AWS Config</h3>
-        <p class="meta"><time datetime="2019-02">February 2019</time> — <time datetime="2021-09">September 2021</time></p>
+        <p>Software Development Engineer</p>
+        <p class="meta"><time datetime="2019-02">February 2019</time> - <time datetime="2021-09">September 2021</time></p>
         <ul>
-          <li>Built organization-wide compliance features and deployment orchestration across AWS accounts.</li>
-          <li>Designed APIs and mentored interns.</li>
+          <li>Sole developer on a new resource configuration ingestion subsystem for the public launch of Conformance Pack Resource Compliance.</li>
+          <li>Built long-running fan-out polling workflows, RPC APIs, alarms, and IaC for Organization Conformance Packs and Organization Config Rules across large multi-account AWS orgs.</li>
+          <li>Mentored an intern (converted to full-time) + new hires, and ran a team systems reading group.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Internships</h3>
+        <p class="meta"><time datetime="2017-06">June 2017</time> - <time datetime="2018-09">September 2018</time></p>
+        <ul>
+          <li>AWS Config SDE Intern (Jun - Sep 2018): designed and built APIs and cloud services for aggregated account compliance snapshots.</li>
+          <li>DIS Corp Software Intern (Jun 2017 - Jan 2018): built features on a Java/Groovy Spring REST service backed by Postgres.</li>
         </ul>
       </article>
     </section>
-    <section class="resume-section" aria-labelledby="focus-heading">
-      <h2 id="focus-heading">Engineering focus</h2>
-      <p>Distributed systems, policy tooling, compliance engineering, API design, data processing, and technical leadership.</p>
+    <section class="resume-section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <p>Java, Kotlin, TypeScript, Python, AWS, CloudFormation, CDK, Docker, OpenSearch, NoSQL database design, Spring, Dagger, distributed systems, API design, compliance/safety tooling.</p>
+    </section>
+    <section class="resume-section" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <p>Western Washington University (2014 - 2018): BS Computer Science, BA Economics, Mathematics minor.</p>
     </section>
   </main>
   <footer class="site-footer wrap"><a href="/">Back to homepage</a></footer>
