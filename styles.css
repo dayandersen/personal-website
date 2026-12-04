@@ -89,21 +89,35 @@ nav a { font-size: .9375rem; text-decoration: none; padding-block: .5rem; }
   nav, .links { gap: 1.1rem; }
 }
 @media print {
-  :root { color-scheme: light; --bg: #fff; --text: #000; --muted: #333; --accent: #000; --line: #bbb; --surface: #fff; }
-  body { font-size: 11pt; }
+  @page { size: letter; margin: 0.45in 0.55in; }
+  :root { color-scheme: light; --bg: #fff; --text: #000; --muted: #222; --accent: #000; --line: #bbb; --surface: #fff; }
+  body { font-size: 9.2pt; line-height: 1.35; }
   .wrap { width: 100%; }
   .site-header, .site-footer, .skip-link, .intro .links, .contact .links, .print-hint { display: none; }
-  .intro, .section { padding-block: 1rem; }
-  h1 { font-size: 28pt; }
-  h2 { font-size: 19pt; }
-  h3 { font-size: 13pt; }
+  .intro, .section { padding-block: .85rem; }
+  h1 { font-size: 24pt; }
+  h2 { font-size: 16pt; }
+  h3 { font-size: 11.5pt; }
   h2, h3 { break-after: avoid; }
   article, .contact { break-inside: avoid; }
+  .resume-intro { padding-block: 0 0.45rem; }
+  .resume-intro h1 { font-size: 18pt; letter-spacing: -.03em; text-wrap: normal; }
+  .resume-intro .lead { font-size: 10pt; margin-top: 0.15rem; }
+  .resume-intro .role-interest { font-size: 8.8pt; margin-top: 0.12rem; }
+  .resume-contact { font-size: 8.6pt; margin-top: 0.2rem; }
+  .resume-section { padding-block: 0.42rem; }
+  .resume-section h2 { font-size: 10.5pt; margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: .04em; }
+  .resume-section h3 { font-size: 9.8pt; margin-block: 0.4rem 0.08rem; }
+  .resume-section article:first-of-type h3 { margin-top: 0.1rem; }
+  .resume-section .meta { font-size: 8.4pt; line-height: 1.25; }
+  .resume-section ul { margin: 0.2rem 0 0; padding-left: 1.1rem; }
+  .resume-section li + li { margin-top: 0.12rem; }
   .work-item, .experience-list article { grid-template-columns: 12rem minmax(0, 1fr); gap: 1rem; }
-  .result strong { font-size: 23pt; }
+  .result strong { font-size: 20pt; }
   .writing-list { display: block; }
-  .writing-list article { padding: .5rem 0; }
-  a[href^="https://"]::after { content: " (" attr(href) ")"; font-size: 9pt; overflow-wrap: anywhere; }
+  .writing-list article { padding: .4rem 0; }
+  a[href^="https://"]::after { content: " (" attr(href) ")"; font-size: 8.5pt; overflow-wrap: anywhere; }
+  .resume-contact a::after { content: none; }
 }
 /* No motion effects: all content is visible immediately, including with reduced motion or JavaScript disabled. */
 
