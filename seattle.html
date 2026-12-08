@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Seattle Data Investigations - Dayne Andersen-Lambrecht</title>
+  <meta name="description" content="Public-record trackers on Seattle macro trends, jobs vs. Bellevue, building permits, city taxes, and public schools (2015-2026).">
+  <link rel="canonical" href="https://dandersen.net/seattle">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .inv-section { padding-block: 2rem; border-top: 1px solid var(--line); }
+    .inv-section h2 { font-size: 1.4rem; margin-bottom: 1rem; }
+    .inv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: .85rem;
+    }
+    .inv-card {
+      display: flex;
+      flex-direction: column;
+      padding: 1.15rem 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: .3rem;
+      text-decoration: none;
+      transition: border-color .2s ease, transform .2s ease, background-color .2s ease;
+    }
+    .inv-card.featured {
+      grid-column: 1 / -1;
+      border-left: 4px solid var(--accent);
+      padding: 1.35rem 1.4rem;
+    }
+    .inv-card:hover,
+    .inv-card:focus-visible {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .inv-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .inv-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: .75rem;
+      margin-bottom: .6rem;
+    }
+    .inv-tag {
+      color: var(--accent);
+      font: .72rem/1.3 ui-monospace, SFMono-Regular, Consolas, monospace;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+    .inv-arrow { color: var(--muted); font-size: 1.1rem; line-height: 1; }
+    .inv-card h3 { margin: 0 0 .45rem; color: var(--text); font-size: 1.2rem; line-height: 1.25; }
+    .inv-card.featured h3 { font-size: 1.4rem; }
+    .inv-card p { font-size: .95rem; line-height: 1.55; max-width: 58rem; }
+    .inv-sources {
+      margin-top: .75rem;
+      font: .76rem/1.45 ui-monospace, SFMono-Regular, Consolas, monospace;
+      color: var(--muted);
+    }
+    .inv-url {
+      margin-top: auto;
+      padding-top: .85rem;
+      color: var(--accent);
+      font: .75rem/1.3 ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    .inv-notes { padding-left: 1.25rem; color: var(--muted); max-width: 48rem; }
+    .inv-notes li + li { margin-top: .5rem; }
+    @media (max-width: 52rem) {
+      .inv-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .inv-card { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="/" aria-label="Dayne Andersen-Lambrecht, home">dayne<span aria-hidden="true"> /</span></a>
+    <nav aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/#projects">Projects</a>
+      <a href="/resume">Résumé</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main-content" class="wrap" tabindex="-1">
+    <header class="resume-intro">
+      <p class="eyebrow">Local data · 2015–2026</p>
+      <h1>Seattle Data Investigations<span class="accent">.</span></h1>
+      <p class="lead">Public-record trackers on Seattle housing, permits, city taxes, jobs, schools, and crime.</p>
+      <p class="intro-detail">Built to test common arguments about Seattle against primary government datasets (WA OFM, BLS, PSRC, Census BPS, SDCI, Bellevue, OSPI, OERF, ACFR, and SPD NIBRS). Personal project with no institutional or political affiliation.</p>
+    </header>
+
+    <section class="inv-section" aria-labelledby="sites-heading">
+      <h2 id="sites-heading">Live investigations</h2>
+      <div class="inv-grid">
+        <a class="inv-card featured" href="https://seattle-macro.dandersen.net/" target="_blank" rel="noopener noreferrer">
+          <div class="inv-card-top"><span class="inv-tag">Start here · overview + explainers</span><span class="inv-arrow" aria-hidden="true">↗</span></div>
+          <h3>Seattle Macro Story (2019–2026)</h3>
+          <p>Seven-year synthesis of Seattle's split screen: rapid residential growth (+86k residents, +65k homes, flat real rents, Link light rail +56%, homicides below 2019) alongside a stalled commercial, office, and apartment-building engine. Includes two interactive explainers on apartment feasibility and Washington's budget-based property-tax shift.</p>
+          <div class="inv-sources">Sources: WA OFM, FRED/BLS, Census BPS, SDCI, Seattle OERF &amp; 2025 ACFR, PSRC, WA OSPI, SPD NIBRS, Sound Transit</div>
+          <span class="inv-url">seattle-macro.dandersen.net</span>
+        </a>
+
+        <a class="inv-card" href="https://jobs.dandersen.net/" target="_blank" rel="noopener noreferrer">
+          <div class="inv-card-top"><span class="inv-tag">Deep dive · labor &amp; office</span><span class="inv-arrow" aria-hidden="true">↗</span></div>
+          <h3>Seattle vs. Bellevue Jobs</h3>
+          <p>Started from an argument over whether tech jobs left Seattle for Bellevue. Tracks city-limits covered employment, metro software/information payrolls, 37-employer WARN layoff notices, downtown office vacancy, and a Census housing-permit overlay.</p>
+          <div class="inv-sources">Sources: PSRC, BLS CES &amp; LAUS, WA ESD WARN, Kidder Mathews, Census BPS</div>
+          <span class="inv-url">jobs.dandersen.net</span>
+        </a>
+
+        <a class="inv-card" href="https://permits.dandersen.net/" target="_blank" rel="noopener noreferrer">
+          <div class="inv-card-top"><span class="inv-tag">Deep dive · housing supply</span><span class="inv-arrow" aria-hidden="true">↗</span></div>
+          <h3>Seattle vs. Bellevue Permits</h3>
+          <p>Monthly and annual housing units and construction value authorized by each city from 2015 onward, separating like-for-like Census Building Permits Survey series from city-specific SDCI and Bellevue records.</p>
+          <div class="inv-sources">Sources: U.S. Census BPS, Seattle SDCI monthly summaries, Bellevue Development Services</div>
+          <span class="inv-url">permits.dandersen.net</span>
+        </a>
+
+        <a class="inv-card" href="https://seattle-schools.dandersen.net/" target="_blank" rel="noopener noreferrer">
+          <div class="inv-card-top"><span class="inv-tag">Deep dive · public schools</span><span class="inv-arrow" aria-hidden="true">↗</span></div>
+          <h3>Seattle &amp; Shoreline School Data</h3>
+          <p>OSPI math and ELA pass rates paired with student growth scores across Seattle and Shoreline public schools, separating neighborhood vs. option schools and excluding science opt-out distortions.</p>
+          <div class="inv-sources">Sources: WA OSPI Report Card Assessment &amp; Growth datasets</div>
+          <span class="inv-url">seattle-schools.dandersen.net</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="inv-section" aria-labelledby="method-heading">
+      <h2 id="method-heading">How these are built</h2>
+      <ul class="inv-notes">
+        <li>Every chart is generated from archived primary files with SHA-256 manifests and verified by an independent re-derivation audit script.</li>
+        <li>Observational data is kept separate from causal claims: interest rates, remote work, tech layoffs, and local policy all moved together after 2020.</li>
+        <li>All four sites are standalone static HTML/SVG builds with system fonts and zero trackers or third-party scripts.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <a href="/">Back to homepage</a>
+    <a href="#main-content">Back to top</a>
+  </footer>
+</body>
+</html>
