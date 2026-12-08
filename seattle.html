@@ -91,7 +91,7 @@
       <p class="eyebrow">Local data · 2015–2026</p>
       <h1>Seattle Data Investigations<span class="accent">.</span></h1>
       <p class="lead">Public-record trackers on Seattle housing, permits, city taxes, jobs, schools, and crime.</p>
-      <p class="intro-detail">Built to test common arguments about Seattle against primary government datasets (WA OFM, BLS, PSRC, Census BPS, SDCI, Bellevue, OSPI, OERF, ACFR, and SPD NIBRS). Personal project with no institutional or political affiliation.</p>
+      <p class="intro-detail">Built to test common arguments about Seattle against primary public records: state population counts, federal job and inflation trackers, city building permits, school report cards, audited city budgets, and police reports. Personal project with no institutional or political affiliation.</p>
     </header>
 
     <section class="inv-section" aria-labelledby="sites-heading">
@@ -100,32 +100,32 @@
         <a class="inv-card featured" href="https://seattle-macro.dandersen.net/" target="_blank" rel="noopener noreferrer">
           <div class="inv-card-top"><span class="inv-tag">Start here · overview + explainers</span><span class="inv-arrow" aria-hidden="true">↗</span></div>
           <h3>Seattle Macro Story (2019–2026)</h3>
-          <p>Seven-year synthesis of Seattle's split screen: rapid residential growth (+86k residents, +65k homes, flat real rents, Link light rail +56%, homicides below 2019) alongside a stalled commercial, office, and apartment-building engine. Includes two interactive explainers on apartment feasibility and Washington's budget-based property-tax shift.</p>
-          <div class="inv-sources">Sources: WA OFM, FRED/BLS, Census BPS, SDCI, Seattle OERF &amp; 2025 ACFR, PSRC, WA OSPI, SPD NIBRS, Sound Transit</div>
+          <p>Synthesis of Seattle's split screen: rapid residential growth (+86k residents and +66k homes since 2020, flat inflation-adjusted metro rents, +56% Link light rail boardings with major line expansions, homicides below 2019) alongside a stalled commercial, office, and apartment-building engine. Includes two interactive explainers on apartment feasibility and Washington's budget-based property-tax shift.</p>
+          <div class="inv-sources">Sources: state population &amp; schools, federal inflation/jobs/permits, Seattle &amp; Bellevue permits, city budgets &amp; audited financials, Kidder Mathews office reports, Seattle Police, Sound Transit</div>
           <span class="inv-url">seattle-macro.dandersen.net</span>
         </a>
 
         <a class="inv-card" href="https://jobs.dandersen.net/" target="_blank" rel="noopener noreferrer">
           <div class="inv-card-top"><span class="inv-tag">Deep dive · labor &amp; office</span><span class="inv-arrow" aria-hidden="true">↗</span></div>
           <h3>Seattle vs. Bellevue Jobs</h3>
-          <p>Started from an argument over whether tech jobs left Seattle for Bellevue. Tracks city-limits covered employment, metro software/information payrolls, 37-employer WARN layoff notices, downtown office vacancy, and a Census housing-permit overlay.</p>
-          <div class="inv-sources">Sources: PSRC, BLS CES &amp; LAUS, WA ESD WARN, Kidder Mathews, Census BPS</div>
+          <p>Started from an argument over whether tech jobs left Seattle for Bellevue. Tracks payroll jobs inside each city's limits, metro software/information payrolls, 37-employer 60-day layoff notices (WARN), downtown office vacancy, and a Census housing-permit overlay.</p>
+          <div class="inv-sources">Sources: regional employment counts (PSRC), federal job surveys (BLS), WA layoff notices, Kidder Mathews, Census permits</div>
           <span class="inv-url">jobs.dandersen.net</span>
         </a>
 
         <a class="inv-card" href="https://permits.dandersen.net/" target="_blank" rel="noopener noreferrer">
           <div class="inv-card-top"><span class="inv-tag">Deep dive · housing supply</span><span class="inv-arrow" aria-hidden="true">↗</span></div>
           <h3>Seattle vs. Bellevue Permits</h3>
-          <p>Monthly and annual housing units and construction value authorized by each city from 2015 onward, separating like-for-like Census Building Permits Survey series from city-specific SDCI and Bellevue records.</p>
-          <div class="inv-sources">Sources: U.S. Census BPS, Seattle SDCI monthly summaries, Bellevue Development Services</div>
+          <p>Monthly and annual housing units and construction value authorized by each city from 2015 onward, separating like-for-like Census Building Permits Survey series from city-specific Seattle and Bellevue permit logs.</p>
+          <div class="inv-sources">Sources: U.S. Census Building Permits Survey, Seattle permitting summaries, Bellevue Development Services</div>
           <span class="inv-url">permits.dandersen.net</span>
         </a>
 
         <a class="inv-card" href="https://seattle-schools.dandersen.net/" target="_blank" rel="noopener noreferrer">
           <div class="inv-card-top"><span class="inv-tag">Deep dive · public schools</span><span class="inv-arrow" aria-hidden="true">↗</span></div>
           <h3>Seattle &amp; Shoreline School Data</h3>
-          <p>OSPI math and ELA pass rates paired with student growth scores across Seattle and Shoreline public schools, separating neighborhood vs. option schools and excluding science opt-out distortions.</p>
-          <div class="inv-sources">Sources: WA OSPI Report Card Assessment &amp; Growth datasets</div>
+          <p>State math and reading (ELA) pass rates paired with student growth scores across Seattle and Shoreline public schools, separating neighborhood vs. option schools and accounting for high science-test opt-out rates.</p>
+          <div class="inv-sources">Sources: WA state Report Card assessment &amp; student growth datasets</div>
           <span class="inv-url">seattle-schools.dandersen.net</span>
         </a>
       </div>
@@ -134,7 +134,7 @@
     <section class="inv-section" aria-labelledby="method-heading">
       <h2 id="method-heading">How these are built</h2>
       <ul class="inv-notes">
-        <li>Every chart is generated from archived primary files with SHA-256 manifests and verified by an independent re-derivation audit script.</li>
+        <li>Chart series are built from archived primary public files with checksums and verified by independent re-derivation audit scripts (summary cards for office vacancy and light rail boardings are transcribed from published reports).</li>
         <li>Observational data is kept separate from causal claims: interest rates, remote work, tech layoffs, and local policy all moved together after 2020.</li>
         <li>All four sites are standalone static HTML/SVG builds with system fonts and zero trackers or third-party scripts.</li>
       </ul>
